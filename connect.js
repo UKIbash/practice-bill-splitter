@@ -1,3 +1,3 @@
-import { settle } from './sample.js';
+import { settle } from './engine/settle.js';
 import { start } from './screens/app.js';
 start(settle);
